@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="阮章涛的机器人算法、具身智能与控制工程方向个人学术作品集。"
+    />
+    <title>阮章涛 | Robotics Algorithm Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Site navigation">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <img src="assets/media/buaa-logo.png" alt="" />
+        <span>RUAN ZHANGTAO</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects" data-i18n="nav.projects">项目</a>
+        <a href="#awards" data-i18n="nav.awards">奖项</a>
+        <a href="#skills" data-i18n="nav.skills">技能</a>
+        <a href="#contact" data-i18n="nav.contact">联系</a>
+      </nav>
+      <div class="language-toggle" aria-label="Language selector">
+        <button type="button" data-lang="zh" class="is-active">中文</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-bg-carousel" aria-hidden="true">
+          <img src="assets/personal/life-01.jpg" alt="" />
+          <img src="assets/personal/life-04.jpg" alt="" />
+          <img src="assets/personal/life-05.jpg" alt="" />
+          <img src="assets/personal/life-06.jpg" alt="" />
+          <img src="assets/personal/life-03.jpg" alt="" />
+          <img src="assets/personal/life-02.jpg" alt="" />
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">机器人算法 / 具身智能 / 控制工程</p>
+          <h1 id="hero-title" data-i18n="hero.name">阮章涛</h1>
+          <p class="hero-role" data-i18n="hero.role">
+            面向机器人抓取、VLA 复现、世界模型与火源检测决策的算法实习生候选人。
+          </p>
+          <p class="hero-summary" data-i18n="hero.summary">
+            具备机器人系统落地、模仿学习、视觉语言行动模型、控制算法与英文科研阅读能力，关注从数据采集、模型训练到真机部署的完整闭环。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#projects" data-i18n="hero.primaryAction">查看项目</a>
+            <a
+              class="secondary-action"
+              href="assets/docs/resume-ruan-zhangtao.pdf"
+              download
+              data-i18n="hero.resumeAction"
+              >下载简历</a
+            >
+          </div>
+          <div class="contact-strip" id="hero-contact"></div>
+          <div class="hero-skill-pills" id="hero-skill-pills"></div>
+        </div>
+      </section>
+
+      <section class="section-block education-block" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="education.eyebrow">Education</p>
+          <h2 id="education-title" data-i18n="education.title">教育背景</h2>
+        </div>
+        <div class="education-grid" id="education-grid"></div>
+      </section>
+
+      <section class="section-block" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading compact">
+          <p class="eyebrow" data-i18n="projects.eyebrow">Selected Work</p>
+          <h2 id="projects-title" data-i18n="projects.title">核心项目</h2>
+          <p data-i18n="projects.subtitle">
+            用真实项目材料展示算法设计、系统集成和真机部署能力。
+          </p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <section class="section-block awards-section" id="awards" aria-labelledby="awards-title">
+        <div class="section-heading awards-heading">
+          <div>
+            <p class="eyebrow" data-i18n="awards.eyebrow">Awards</p>
+            <h2 id="awards-title" data-i18n="awards.title">获奖情况</h2>
+          </div>
+          <span class="section-caret" aria-hidden="true">⌄</span>
+        </div>
+        <div id="awards-list"></div>
+      </section>
+
+      <section class="section-block terminal-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="skills.eyebrow">Console</p>
+          <h2 id="skills-title" data-i18n="skills.title">技术栈命令行</h2>
+          <p data-i18n="skills.subtitle">点击命令查看对应技能说明。</p>
+        </div>
+        <div class="terminal-window" aria-label="Interactive skills console">
+          <div class="terminal-titlebar">
+            <span class="terminal-dot dot-red"></span>
+            <span class="terminal-dot dot-yellow"></span>
+            <span class="terminal-dot dot-green"></span>
+            <strong data-i18n="skills.windowTitle">命令行</strong>
+          </div>
+          <div class="terminal-screen">
+            <p class="terminal-line"><span>$</span> <strong id="terminal-command">help</strong></p>
+            <div class="terminal-output" id="terminal-output"></div>
+            <div class="terminal-command-grid" id="skill-command-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+          <h2 id="contact-title" data-i18n="contact.title">保持联系</h2>
+          <p data-i18n="contact.summary">
+            欢迎交流机器人算法、具身智能、控制工程和科研实习机会。
+          </p>
+        </div>
+        <div class="contact-actions" id="contact-actions"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span data-i18n="footer.line">Built as a static bilingual portfolio from resume and project materials.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
