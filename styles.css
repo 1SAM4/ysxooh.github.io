@@ -550,6 +550,18 @@ main {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.project-media-grid.media-count-1 {
+  display: flex;
+  justify-content: center;
+  padding: clamp(18px, 3vw, 32px);
+}
+
+.project-media-grid.media-count-1 .media-tile {
+  width: min(920px, 100%);
+  border: 1px solid rgba(0, 82, 159, 0.12);
+  border-radius: 8px;
+}
+
 .media-tile {
   position: relative;
   min-height: 260px;
@@ -883,7 +895,6 @@ main {
     grid-template-columns: 1fr;
   }
 
-  .project-media-grid,
   .project-media-grid.media-count-3,
   .project-media-grid.media-count-2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -965,7 +976,6 @@ main {
   }
 
   .education-grid,
-  .project-media-grid,
   .project-media-grid.media-count-3,
   .project-media-grid.media-count-2 {
     grid-template-columns: 1fr;

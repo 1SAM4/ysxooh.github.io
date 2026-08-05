@@ -7,20 +7,20 @@ const content = {
       contact: "联系",
     },
     hero: {
-      eyebrow: "机器人算法 / 具身智能 / 控制工程",
+      eyebrow: "机器人算法 / 具身智能 / 视频 AI Agent / 控制工程",
       name: "阮章涛",
-      role: "面向机器人抓取、VLA 复现、世界模型与火源检测决策的算法实习生候选人。",
+      role: "面向机器人抓取、VLA 复现、世界模型与视频 AI Agent 的算法实习生候选人。",
       summary:
-        "具备机器人系统落地、模仿学习、视觉语言行动模型、控制算法与英文科研阅读能力，关注从数据采集、模型训练到真机部署的完整闭环。",
+        "具备机器人系统落地、模仿学习、视觉语言行动模型、视频理解与 Agent 工具开发能力，关注从数据采集、模型训练到真实部署的完整闭环。",
       primaryAction: "查看项目",
       resumeAction: "下载简历",
       panelTitle: "控制工程 · 2026",
       panelText: "求职方向：机器人算法 / 具身智能",
-      metricOneValue: "98%",
-      metricOneLabel: "火源检测准确率",
+      metricOneValue: "RAG + Agent",
+      metricOneLabel: "视频语义理解与工具编排",
       metricTwoValue: "TOEIC 960",
       metricTwoLabel: "学术英语与交流",
-      skillPills: ["机器人算法", "VLA 复现", "世界模型", "控制工程"],
+      skillPills: ["机器人算法", "VLA 复现", "世界模型", "视频 AI Agent", "控制工程"],
     },
     education: {
       eyebrow: "Education",
@@ -63,10 +63,7 @@ const content = {
                 "在 Backbone 中嵌入 CBAM 注意力模块，通过通道与空间维度的双重加权增强小尺寸火焰特征提取能力；构建动态贝叶斯网络风险评估模型，设计火焰面积、置信度、亮度三输入拓扑结构，实现多维风险量化推理。",
             },
           ],
-          outcomes: [
-            "2025 年度国家级大创项目",
-            "核心检测算法准确率 98%",
-          ],
+          outcomes: ["2025 年度国家级大创项目", "核心检测算法准确率 98%"],
           media: [
             {
               src: "assets/media/yolov8-visual.png",
@@ -231,7 +228,13 @@ const content = {
             },
           ],
           outcomes: ["构建带时间戳的结构化流程", "封装 OCR / 视频理解 / 时间戳定位工具"],
-          media: [],
+          media: [
+            {
+              src: "assets/media/qingxiang-video-agent-review.png",
+              label: "视频语义切分与时间戳审核工具",
+              fit: "contain",
+            },
+          ],
         },
       ],
     },
@@ -270,7 +273,7 @@ const content = {
           key: "yolov8",
           command: "yolov8",
           title: "YOLOv8 / 视觉检测",
-          lines: ["使用 YOLOv8n 进行复杂火场小目标火源检测。", "在 Backbone 中嵌入 CBAM 注意力模块，提高烟雾与强光干扰下的小火焰特征提取能力。"],
+          lines: ["使用 YOLOv8n 进行轻量化目标检测与视觉感知实验。", "熟悉检测模型数据标注、训练、推理部署和注意力模块改造。"],
         },
         {
           key: "kalman-fusion",
@@ -286,7 +289,7 @@ const content = {
       items: [
         {
           title: "2025 年度国家级大创项目",
-          detail: "面对复杂火场环境的消防机器人火源检测及灭火决策",
+          detail: "国家级大学生创新创业训练计划立项",
           date: "2025",
         },
         {
@@ -330,20 +333,20 @@ const content = {
       contact: "Contact",
     },
     hero: {
-      eyebrow: "Robotics Algorithms / Embodied AI / Control Engineering",
+      eyebrow: "Robotics Algorithms / Embodied AI / Video AI Agent / Control Engineering",
       name: "Ruan Zhangtao",
-      role: "Robotics algorithm intern candidate focused on robotic grasping, VLA reproduction, world models, and fire-source decision systems.",
+      role: "Robotics algorithm intern candidate focused on robotic grasping, VLA reproduction, world models, and video AI agents.",
       summary:
-        "I work across robot system integration, imitation learning, vision-language-action models, control algorithms, and English technical communication, with an emphasis on full loops from data collection and training to real-robot deployment.",
+        "I work across robot system integration, imitation learning, vision-language-action models, video understanding, and agent-tool development, with an emphasis on full loops from data collection and training to real deployment.",
       primaryAction: "View projects",
       resumeAction: "Download resume",
       panelTitle: "Control Engineering · 2026",
       panelText: "Target roles: Robotics Algorithms / Embodied AI",
-      metricOneValue: "98%",
-      metricOneLabel: "fire-source detection accuracy",
+      metricOneValue: "RAG + Agent",
+      metricOneLabel: "video semantic understanding and tool orchestration",
       metricTwoValue: "TOEIC 960",
       metricTwoLabel: "academic English and communication",
-      skillPills: ["Robotics Algorithms", "VLA Reproduction", "World Models", "Control Engineering"],
+      skillPills: ["Robotics Algorithms", "VLA Reproduction", "World Models", "Video AI Agent", "Control Engineering"],
     },
     education: {
       eyebrow: "Education",
@@ -386,10 +389,7 @@ const content = {
                 "Embedded CBAM into the backbone to strengthen small flame feature extraction across channel and spatial dimensions; built a dynamic Bayesian risk model with flame area, confidence, and brightness as inputs for multi-factor risk inference.",
             },
           ],
-          outcomes: [
-            "2025 national innovation project",
-            "98% core detection accuracy",
-          ],
+          outcomes: ["2025 national innovation project", "98% core detection accuracy"],
           media: [
             {
               src: "assets/media/yolov8-visual.png",
@@ -554,7 +554,13 @@ const content = {
             },
           ],
           outcomes: ["Timestamped structured workflow extraction", "OCR / video understanding / timestamp tools"],
-          media: [],
+          media: [
+            {
+              src: "assets/media/qingxiang-video-agent-review.png",
+              label: "Video semantic segmentation and timestamp review tool",
+              fit: "contain",
+            },
+          ],
         },
       ],
     },
@@ -593,7 +599,7 @@ const content = {
           key: "yolov8",
           command: "yolov8",
           title: "YOLOv8 / Vision Detection",
-          lines: ["Used YOLOv8n for small fire-source detection in complex fire scenes.", "Integrated CBAM into the backbone to improve small-flame feature extraction under smoke and strong-light interference."],
+          lines: ["Used YOLOv8n for lightweight object detection and visual perception experiments.", "Familiar with annotation, training, inference deployment, and attention-module modification for detection models."],
         },
         {
           key: "kalman-fusion",
@@ -609,7 +615,7 @@ const content = {
       items: [
         {
           title: "2025 National Innovation Project",
-          detail: "Fire-source detection and extinguishing decision system for firefighting robots",
+          detail: "National Undergraduate Innovation and Entrepreneurship Training Program",
           date: "2025",
         },
         {
