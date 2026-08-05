@@ -213,6 +213,26 @@ const content = {
             },
           ],
         },
+        {
+          title: "轻象工业多模态知识理解系统",
+          period: "2026.07 - 2026.08",
+          role: "杭州轻象科技有限公司 · 算法实习生",
+          tags: ["EfficientGEBD", "VLM", "OCR", "RAG", "Agent Tools", "SOP"],
+          blocks: [
+            {
+              title: "主要内容",
+              body:
+                "面向工业场景的多模态知识理解系统，将操作视频与 SOP 文档转化为带时间戳、可检索、可溯源的结构化流程，服务于 RAG 与智能 Agent。",
+            },
+            {
+              title: "负责工作",
+              body:
+                "负责视频语义切分与 Agent 工具开发。基于 EfficientGEBD 检测帧间视觉变化，再结合 VLM 提取动作、对象和状态语义，将视觉边界转化为真实操作事件，并封装 OCR、视频理解和时间戳定位等 Tools。",
+            },
+          ],
+          outcomes: ["构建带时间戳的结构化流程", "封装 OCR / 视频理解 / 时间戳定位工具"],
+          media: [],
+        },
       ],
     },
     skills: {
@@ -516,6 +536,26 @@ const content = {
             },
           ],
         },
+        {
+          title: "Qingxiang Multimodal Knowledge Understanding System",
+          period: "2026.07 - 2026.08",
+          role: "Algorithm intern, Hangzhou Qingxiang Technology",
+          tags: ["EfficientGEBD", "VLM", "OCR", "RAG", "Agent Tools", "SOP"],
+          blocks: [
+            {
+              title: "Main Scope",
+              body:
+                "Built a multimodal knowledge-understanding system for industrial workflows, converting operation videos and SOP documents into timestamped, searchable, and traceable structured procedures for RAG and intelligent agents.",
+            },
+            {
+              title: "My Work",
+              body:
+                "Handled video semantic segmentation and agent-tool development. Used EfficientGEBD to detect inter-frame visual changes, combined VLM outputs to extract action, object, and state semantics, converted visual boundaries into real operation events, and wrapped OCR, video understanding, and timestamp-location tools.",
+            },
+          ],
+          outcomes: ["Timestamped structured workflow extraction", "OCR / video understanding / timestamp tools"],
+          media: [],
+        },
       ],
     },
     skills: {
@@ -764,11 +804,15 @@ function renderProjects() {
 
     copy.append(meta, title, body, outcomes);
 
-    const media = document.createElement("div");
-    media.className = `project-media-grid media-count-${project.media.length}`;
-    project.media.forEach((item) => media.append(createMediaTile(item)));
+    card.append(copy);
 
-    card.append(copy, media);
+    if (project.media?.length) {
+      const media = document.createElement("div");
+      media.className = `project-media-grid media-count-${project.media.length}`;
+      project.media.forEach((item) => media.append(createMediaTile(item)));
+      card.append(media);
+    }
+
     grid.append(card);
   });
 }
